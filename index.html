@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- fontawesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- tailwind cdn -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <!-- google font -->
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><a class="logoName" href="">
+            BOOK VERSE
+        </a></div>
+        <input type="checkbox" id="check">
+        <label class="icons" for="check">
+            <i id="menuIcon" class="fa-solid fa-bars"></i>
+            <i id="closeIcon" class="fa-solid fa-xmark"></i>
+        </label>
+        <ul class="navLinks">
+            <li class="links"><a class="link" href="">Home</a></li>
+            <li class="links"><a class="link" href="">Books</a></li>
+            <li class="links"><a class="link" href="">Review</a></li>
+            <li class="links"><a class="link" href="">About</a></li>
+            <li class="links"><a class="link" href="">Contact</a></li>
+        </ul>
+    </nav>
+       <section class="heroSection">
+            <div class="container1">
+                <div class="heroText">
+                    Discover Your New Favourite Book
+                    <div><button class="heroBtn"> <a id="heroBtn" href="">Shop Now</a></button></div>
+                </div>
+                <div class="heroImg">
+                    <img id="heroImg" src="./img/heroimg1.jpg" alt="no image">
+                </div>
+                
+            </div>
+       </section>  
+
+    <section class="cardSection">
+        <div class="heading">BOOKS</div>
+       <div class="subHead">Classics</div>
+           <div class="container2 grid grid-cols-1 lg:grid-cols-3">
+             <!-- card -->
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book1.jpg" alt=""></div>
+                <p class="cardPara" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book2.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book3.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+           </div>
+    </section>
+    <section class="cardSection">
+       <div class="subHead">Top Sellers</div>
+           <div class="container2 grid grid-cols-1 lg:grid-cols-3">
+             <!-- card -->
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book4.jpg" alt=""></div>
+                <p class="cardPara" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book5.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book6.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+           </div>
+    </section>
+    <section class="cardSection">
+       <div class="subHead">New Arrivals</div>
+           <div class="container2 grid grid-cols-1 lg:grid-cols-3">
+             <!-- card -->
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book7.jpg" alt=""></div>
+                <p class="cardPara" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book8.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+             <div class="card">
+                <div class="cardImg"><img id="cardImg" src="./img/book9.jpg" alt=""></div>
+                <p class="cardPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis beatae fugit</p>
+                <div class="details">
+                    <h3 class="head3">$10</h3>
+                    <a class="bookBtn" href="">Book Now</a>
+                </div>
+             </div>
+           </div>
+    </section>
+         <!-- Customer Reviews -->
+<section class="reviewSection ">
+    <div class="heading">CUSTOMER REVIEWS</div>
+          <div class="container4 grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1">
+            <!-- review 1 -->
+            <div class="review">
+                <div class="customerImg">
+                    <img width="100px" class="cusImg" src="./img/profile_pic.webp" alt="No Image">
+                </div>
+                <div class="clientInfo">
+                    <h4>Abhinav S</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint iusto fugit, animi aliquam itaqu.</p>
+                </div>
+            </div>
+            <!-- review 2 -->
+             <div class="review">
+                <div class="customerImg">
+                    <img class="cusImg" src="./img/profile_pic.webp" alt="No Image">
+                </div>
+                <div class="clientInfo">
+                    <h4>Sidharth Dev</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint iusto fugit, animi aliquam itaqu.</p>
+                </div>
+            </div>
+             <!-- review 3 -->
+              <div class="review" id="review3">
+                <div class="customerImg">
+                    <img class="cusImg" src="./img/profile_pic.webp" alt="No Image">
+                </div>
+                <div class="clientInfo">
+                    <h4>Devarag G</h4>
+                    <div class="rating">★★★★★</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint iusto fugit, animi aliquam itaqu.</p>
+                </div>
+            </div>
+          </div>
+</section>
+<section class="contactSection">
+    <div class="heading">CONTACT US</div>
+          <div class="container5 grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+            <div class="input">
+                <div><input id="nameBox" placeholder="Your Name" type="text"></div>
+                <div><input id="emailBox" placeholder="Your Email" type="email"></div>
+                <div><input id="messageBox" placeholder="Your Message" type="text"></div>
+                <button class="messageBtn"><a id="messageBtn" href="">Send Message</a></button>
+            </div> 
+            <div class="contactImg">
+                <img class="conImg" src="./img/Cozy Bookshop Interior.png" alt="No Image">
+            </div>
+          </div>
+</section>
+<footer class="footer">
+            <p>&copy;June 2026 Design by Book Verse, All Rights Reserved</p>
+            
+</footer>
+</body>
+</html>
